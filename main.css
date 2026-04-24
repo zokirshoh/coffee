@@ -1,0 +1,528 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  font-family: "Inter", sans-serif;
+  background: #14110e;
+  color: white;
+}
+a {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  text-decoration: none;
+}
+a:hover {
+  color: #c99e71;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 4rem;
+}
+.links {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+header {
+  background-image: url("./images/caffee.png");
+  height: 800px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  padding: 0 4rem;
+}
+.text {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 32px;
+}
+h1 {
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 72px;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+p {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 180%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+}
+.btm {
+  padding: 24px 40px;
+  font-weight: 700;
+  font-size: 18px;
+  background: #c99e71;
+  color: white;
+  border: none;
+}
+.card h2 {
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.card span {
+  color: #c99e71;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-items: center;
+  padding: 140px 4rem;
+}
+.uct {
+  font-family: "Urbanist";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  justify-content: center;
+  color: #c99e71;
+}
+.pro {
+  text-align: center;
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+h4 {
+  text-align: center;
+  gap: 34px;
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+.card1 {
+  background: #121315;
+  padding: 48px;
+}
+.card2 {
+  background: #121315;
+  padding: 48px;
+}
+.card3 {
+  background: #121315;
+  padding: 48px;
+}
+section {
+  display: flex;
+}
+.card2 h4 {
+  font-family: "Urbanist";
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #c99e71;
+}
+.Polo {
+  padding: 13px 20px;
+  font-family: "Urbanist";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  background: #c99e71;
+  color: white;
+  border: none;
+  margin-left: 45px;
+}
+.card3 h4 {
+  font-family: "Urbanist";
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #c99e71;
+}
+.eee {
+  margin-left: 48px;
+}
+.ccc {
+  margin-left: 48px;
+}
+.klas {
+  padding: 20px 36px;
+  background: #c99e71;
+  color: white;
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  border: none;
+  margin-left: 640px;
+}
+h6 {
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+.history {
+  padding: 140px 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+.history-images {
+  display: flex;
+  gap: 32px;
+}
+.history .text {
+  width: 100%;
+  height: 635px;
+  padding: 100px 50px;
+  background: #1c1814;
+}
+.history span {
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  color: #c99e71;
+  letter-spacing: 0%;
+}
+.histiry h2 {
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+.history p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 180%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+  color: #ffffffcc;
+}
+.history-images > div {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.text h2 {
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 130%;
+  letter-spacing: 0%;
+}
+.discover {
+  padding: 140px 4rem;
+}
+.maching {
+  width: 100%;
+  background: #1c1814;
+  padding: 80px;  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+}
+.ttt {
+  padding: 20px 36px;
+  background: #c99e71;
+  color: white;
+  border: none;
+  font-family: Inter;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+}
+.menu {
+  display: flex;
+  align-items: center;
+  border: 2px solid #32323d;
+  width: 565px;
+  height: 120px;
+  padding-left: 15px;
+}
+.menu1 {
+  margin-left: 100px;
+  gap: 40px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+.section5 {
+  margin-top: 140px;
+  height: 850px;
+}
+.blog {
+  text-align: center;
+  font-family: "Urbanist";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #c99e71;
+}
+.blog h2 {
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.container5 {
+  margin-left: 175px;
+  margin-top: 56px;
+  display: flex;
+  gap: 40px;
+}
+.ourcards {
+  width: 565px;
+  height: 305px;
+  background: #1c1814;
+  display: flex;
+  padding: 40px 40px;
+}
+.ourcards P {
+  font-family: "Urbanist";
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 180%;
+  letter-spacing: 0%;
+  margin-left: 24px;
+  color: #ffffffcc;
+  width: 332pc;
+  height: 145pc;
+}
+.ourcards img {
+  width: 129px;
+  height: 149px;
+}
+.smith {
+  position: relative;
+  left: 212px;
+  top: -95px;
+}
+.Lee {
+  position: relative;
+  left: 330px;
+  top: -95px;
+}
+.top {
+  margin-left: 175px;
+}
+.pointer {
+  display: flex;
+  margin-left: 1055px;
+  margin-top: -25px;
+}
+.contact {
+  margin-left: 170px;
+  margin-top: -120px;
+  display: flex;
+}
+.booking {
+  width: 585px;
+  height: 652px;
+  padding: 72px 106px;
+  background-color: #1c1814;
+}
+.booking span {
+  text-align: center;
+  margin-left: 145px;
+  font-family: "Urbanist";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #c99e71;
+}
+.booking h2 {
+  text-align: center;
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.booking input {
+  padding: 16px 20px;
+  width: 489px;
+  height: 64px;
+  margin-left: -55px;
+  background-color: #14110e;
+  border: none;
+  font-family: "Urbanist";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 180%;
+  letter-spacing: 0%;
+  color: #ffffffcc;
+}
+.booking button {
+  margin-top: 56px;
+  padding: 20px 36px;
+  margin-left: 90px;
+  font-family: "Inter";
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  background-color: #c99e71;
+  border: none;
+}
+footer {
+  padding: 140px 170px;
+}
+.blog8 {
+  font-family: "Urbanist";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #c99e71;
+  text-align: center;
+}
+.blog8 h2 {
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.container8 {
+  display: flex;
+  gap: 36px;
+}
+.foot-cards {
+  width: 366px;
+  height: 528px;
+  background-color: #1c1814;
+  margin-top: 56px;
+}
+.by {
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+}
+.by h5 {
+  font-family: "Urbanist";
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #c99e71;
+}
+.by small {
+  font-family: "Urbanist";
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  margin-left: 5px;
+}
+.text8 {
+  padding: 20px 24px;
+  margin-top: -30px;
+}
+.text8 p {
+  font-family: "Righteous";
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: 0%;
+}
+.text8 .read {
+  font-family: "Urbanist";
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #c99e71;
+}
+.text8 span {
+  position: relative;
+  top: 5.29px;
+}
+.footer-top {
+  margin-left: 170px;
+  height: 255px;
+}
+.footer-top p {
+  padding-top: 33px;
+  text-align: center;
+  margin-left: -15px;
+  font-family: "Urbanist";
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 180%;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+.tennis {
+  margin-left: -175px;
+  height: 90px;
+  background-color: #1c1814;
+}
+.container12 {
+  display: flex;
+}
+.links12 {
+  margin-top: 82px;
+  margin-left: 36px;
+  gap: 40px;
+}
+.links a {
+  gap: 40px;
+}
+.icons12 {
+  position: relative;
+  left: 300px;
+  top: -58px;
+}
+.icons12 span {
+  position: relative;
+  top: 85px;
+  right: 112px;
+}
+.icons12 input {
+  padding: 21px 28px;
+  width: 328px;
+  height: 72px;
+  border-radius: 36px;
+  border: none;
+  background-color: #1c1814;
+  font-family: "Urbanist";
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 180%;
+  letter-spacing: 0%;
+  color: #ffffffcc;
+}
